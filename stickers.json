@@ -1,4 +1,4 @@
-{
+﻿{
     "version":  1,
     "repository":  "isen11-mochi/chatgpt-sticker-library",
     "cdnBase":  "https://cdn.jsdelivr.net/gh/isen11-mochi/chatgpt-sticker-library@main/",
@@ -14,6 +14,22 @@
                          "use_when":  [
 
                                       ]
+                     },
+                     {
+                         "id":  "sticker-002",
+                         "name":  "天使兔兔",
+                         "tags":  [
+                                      "兔兔",
+                                      "天使",
+                                      "可爱",
+                                      "治愈"
+                                  ],
+                         "use_when":  [
+                                          "表达可爱",
+                                          "温柔回应"
+                                      ],
+                         "meaning":  "白色兔兔，头顶光环与小翅膀，粉色鼻子",
+                         "file":  "stickers/sticker-002.jpg"
                      }
                  ]
 }
