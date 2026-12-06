@@ -11,3 +11,5 @@
 
 在线地址：https://isen11-mochi.github.io/chatgpt-sticker-library/
 Deployment refresh: first sticker gallery release.
+
+GitHub Pages publishing source: GitHub Actions.
