@@ -1,1 +1,19 @@
-﻿{"version":1,"repository":"isen11-mochi/chatgpt-sticker-library","cdnBase":"https://cdn.jsdelivr.net/gh/isen11-mochi/chatgpt-sticker-library@main/","stickers":[]}
+{
+    "version":  1,
+    "repository":  "isen11-mochi/chatgpt-sticker-library",
+    "cdnBase":  "https://cdn.jsdelivr.net/gh/isen11-mochi/chatgpt-sticker-library@main/",
+    "stickers":  [
+                     {
+                         "id":  "sticker-001",
+                         "file":  "stickers/sticker-001.gif",
+                         "name":  "Sticker 1",
+                         "meaning":  "Add meaning",
+                         "tags":  [
+
+                                  ],
+                         "use_when":  [
+
+                                      ]
+                     }
+                 ]
+}
