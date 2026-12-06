@@ -10,3 +10,4 @@
 4. 在 GitHub Desktop 提交并 Push origin，网页会自动更新。
 
 在线地址：https://isen11-mochi.github.io/chatgpt-sticker-library/
+Deployment refresh: first sticker gallery release.
